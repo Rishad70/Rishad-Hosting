@@ -18,7 +18,7 @@ import telebot
 from telebot import types
 from telebot.apihelper import ApiTelegramException
 
-BOT_TOKEN = "9214668916:AAHi0mJwsYA24vqkmx3UQNL2HINVD91q7Yg"
+BOT_TOKEN = "9233376038:AAFi0x_9o1N5Vv9TiTIYtcqiQ7EpEwUcDvE"
 OWNER_USERNAME = "your_username"
 UPDATES_CHANNEL_URL = "https://t.me/your_channel"
 FREE_FILE_LIMIT = 1
