@@ -18,10 +18,10 @@ import telebot
 from telebot import types
 from telebot.apihelper import ApiTelegramException
 
-BOT_TOKEN = "9233376038:AAFi0x_9o1N5Vv9TiTIYtcqiQ7EpEwUcDvE"
+BOT_TOKEN = "9233376038:AAHGjuwrJ-THr6M8bEWixIT9DtVY-yb12OA"
 OWNER_USERNAME = "your_username"
 UPDATES_CHANNEL_URL = "https://t.me/your_channel"
-FREE_FILE_LIMIT = 1
+FREE_FILE_LIMIT = 100
 MAX_UPLOAD_MB = 15
 MAX_ZIP_EXTRACT_MB = 50
 UPLOAD_DIR = os.path.abspath("hosted_files")
